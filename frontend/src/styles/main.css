@@ -1,0 +1,170 @@
+/* General body & container */
+body {
+  font-family: 'Inter', sans-serif;
+  background: #eef2ff; /* light gradient fallback */
+  margin: 0;
+  padding: 0;
+  color: #1f2937; /* dark gray text */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Headings */
+h1, h2, h3 {
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 2.25rem; /* 3xl */
+  color: #4f46e5; /* indigo-700 */
+}
+
+h2 {
+  font-size: 1.25rem; /* xl */
+  color: #374151; /* gray-700 */
+}
+
+/* Cards */
+.card {
+  background-color: #ffffff;
+  border-radius: 1rem; /* 2xl */
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+}
+
+.card-summary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  text-align: center;
+}
+
+.card-summary svg {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.card-summary h3 {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.card-summary p {
+  font-size: 1rem;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  font-weight: 600;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e5e7eb; /* gray-200 */
+  text-align: left;
+}
+
+th {
+  background-color: #f3f4f6; /* gray-100 */
+  font-weight: 600;
+}
+
+tbody tr:hover {
+  background-color: #f9fafb; /* gray-50 */
+}
+
+.status-present {
+  color: #16a34a; /* green-600 */
+  font-weight: 600;
+}
+
+.status-late {
+  color: #ca8a04; /* yellow-600 */
+  font-weight: 600;
+}
+
+.status-denied {
+  color: #dc2626; /* red-600 */
+  font-weight: 600;
+}
+
+/* Navigation Tabs */
+.nav-tabs {
+  display: flex;
+  border-bottom: 2px solid #e5e7eb;
+  margin-bottom: 1.5rem;
+}
+
+.nav-tabs button {
+  margin-right: 1rem;
+  padding-bottom: 0.5rem;
+  font-weight: 600;
+  color: #6b7280; /* gray-500 */
+  border-bottom: 2px solid transparent;
+}
+
+.nav-tabs button.active {
+  color: #4f46e5; /* indigo-700 */
+  border-bottom-color: #4f46e5;
+}
+
+/* QR Scanner */
+.qr-scanner video {
+  border-radius: 0.5rem;
+  width: 20rem;
+  height: 14rem;
+  background-color: black;
+}
+
+.qr-scanner p {
+  font-size: 0.875rem;
+  color: #6b7280; /* gray-500 */
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+/* Scrollable tables */
+.scrollable {
+  max-height: 20rem;
+  overflow-y: auto;
+  border-radius: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card-summary {
+    margin-bottom: 1rem;
+  }
+
+  .qr-scanner video {
+    width: 100%;
+    height: auto;
+  }
+}
